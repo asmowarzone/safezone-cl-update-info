@@ -4,14 +4,7 @@
         "link": "www.bobdevteam.com"
     },
     "update": [
-        {
-            "version": "1.5.09",
-            "download_id": "1Of3eJyjxsDSZ8Jc9p1jH3FL6hlqAcRzb",
-            "download_id_list": [
-                "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/V1.5/SnapKee.V1.5.09.Update.rar",
-                "1Of3eJyjxsDSZ8Jc9p1jH3FL6hlqAcRzb"
-            ]
-        },
+
         {
             "version": "1.5.08",
             "download_id": "141vceMPCloVnhHv_BU9nVLCOWLteBOrQ",
