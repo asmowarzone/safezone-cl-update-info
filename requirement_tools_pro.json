@@ -41,11 +41,11 @@
     },
     {
         "name": "yt-dlp",
-        "version": "2026.11.23",
-        "download_id": "1duzu6lZyLwviYu2F_Y7NCRbUi_1q1kQP",
+        "version": "2026.12.06",
+        "download_id": "1M8ks1UlmiOjXq60VSELjhntvc5K9cmgv",
         "download_id_list": [
-            "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/SNPK-Requirement/yt-dlp.2026.11.23.txt",
-            "1duzu6lZyLwviYu2F_Y7NCRbUi_1q1kQP"
+            "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/SNPK-Requirement/yt-dlp.2026.12.06.txt",
+            "1M8ks1UlmiOjXq60VSELjhntvc5K9cmgv"
         ],
         "filepath": "utilities/tools/yt-dlp/yt-dlp.exe"
     },
@@ -81,11 +81,11 @@
     },
     {
         "name": "gallery-dl",
-        "version": "1.32.21",
-        "download_id": "1Zm4SidkJqAr8u7ONEE_nPm7fw33tAP13",
+        "version": "1.32.22",
+        "download_id": "1kMcr7O7C2yqvwUfGRYtqk94FRz7tVnqu",
         "download_id_list": [
-            "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/SNPK-Requirement/gallery-dl.v1.32.21.rar",
-            "1Zm4SidkJqAr8u7ONEE_nPm7fw33tAP13"
+            "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/SNPK-Requirement/gallery-dl.v1.32.22.rar",
+            "1kMcr7O7C2yqvwUfGRYtqk94FRz7tVnqu"
         ],
         "filepath": "utilities/tools/yt-dlp/gallery-dl.exe",
         "rarpath": "utilities/tools/yt-dlp/gallery-dl.rar"
