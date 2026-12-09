@@ -1,7 +1,11 @@
 Improvements:
 1. Fix Scrapping and Downloading: 
+ - Douyin
+ - X (Twitter)
+ - Medal.tv (Improve Speed)
+ - Vimeo
  - Hongguo | hongguoduanju
- 
+
 2. Improved Overall Scraping and Downloading.
 3. Minor Bug Fixes and UI improvements.
 
