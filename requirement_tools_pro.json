@@ -41,11 +41,11 @@
     },
     {
         "name": "yt-dlp",
-        "version": "2026.12.06",
-        "download_id": "1M8ks1UlmiOjXq60VSELjhntvc5K9cmgv",
+        "version": "2026.12.12",
+        "download_id": "1t7PJuS-FUcj9zIi1n548D1_6RZFZ7NUy",
         "download_id_list": [
-            "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/SNPK-Requirement/yt-dlp.2026.12.06.txt",
-            "1M8ks1UlmiOjXq60VSELjhntvc5K9cmgv"
+            "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/SNPK-Requirement/yt-dlp.2026.12.12.txt",
+            "1t7PJuS-FUcj9zIi1n548D1_6RZFZ7NUy"
         ],
         "filepath": "utilities/tools/yt-dlp/yt-dlp.exe"
     },
