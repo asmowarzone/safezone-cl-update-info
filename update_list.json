@@ -5,6 +5,14 @@
     },
     "update": [
         {
+            "version": "1.5.11",
+            "download_id": "1558Z8H_mi6iHPi1ogbKOzKVfRcW1CYsA",
+            "download_id_list": [
+                "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/V1.5/SnapKee.V1.5.11.Update.rar",
+                "1558Z8H_mi6iHPi1ogbKOzKVfRcW1CYsA"
+            ]
+        },
+        {
             "version": "1.5.10",
             "download_id": "1nj6lF0CyW9LasIXxg-32Zl-2crPov_hR",
             "download_id_list": [

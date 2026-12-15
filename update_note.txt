@@ -1,10 +1,6 @@
 Improvements:
 1. Fix Scrapping and Downloading: 
- - Douyin
- - X (Twitter)
- - Medal.tv (Improve Speed)
- - Vimeo
- - Hongguo | hongguoduanju
+ - WeTv(non-vip): https://wetv.vip
 
 2. Improved Overall Scraping and Downloading.
 3. Minor Bug Fixes and UI improvements.
