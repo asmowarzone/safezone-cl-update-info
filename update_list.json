@@ -5,99 +5,19 @@
     },
     "update": [
         {
+            "version": "1.5.12",
+            "download_id": "177rfqQseaBmaDCbgQHE-oxvLCX4AX57T",
+            "download_id_list": [
+                "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/V1.5/SnapKee.V1.5.12.Update.rar",
+                "177rfqQseaBmaDCbgQHE-oxvLCX4AX57T"
+            ]
+        },
+        {
             "version": "1.5.11",
             "download_id": "1558Z8H_mi6iHPi1ogbKOzKVfRcW1CYsA",
             "download_id_list": [
                 "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/V1.5/SnapKee.V1.5.11.Update.rar",
                 "1558Z8H_mi6iHPi1ogbKOzKVfRcW1CYsA"
-            ]
-        },
-        {
-            "version": "1.5.10",
-            "download_id": "1nj6lF0CyW9LasIXxg-32Zl-2crPov_hR",
-            "download_id_list": [
-                "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/V1.5/SnapKee.V1.5.10.Update.rar",
-                "1nj6lF0CyW9LasIXxg-32Zl-2crPov_hR"
-            ]
-        },
-        {
-            "version": "1.5.09",
-            "download_id": "1Woep4hxRbgqFLV-HhT0_pBX6Frf2aw1o",
-            "download_id_list": [
-                "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/V1.5/SnapKee.V1.5.09.Update.rar",
-                "1Woep4hxRbgqFLV-HhT0_pBX6Frf2aw1o"
-            ]
-        },
-        {
-            "version": "1.5.08",
-            "download_id": "141vceMPCloVnhHv_BU9nVLCOWLteBOrQ",
-            "download_id_list": [
-                "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/V1.5/SnapKee.V1.5.08.Update.rar",
-                "141vceMPCloVnhHv_BU9nVLCOWLteBOrQ"
-            ]
-        },
-        {
-            "version": "1.5.07",
-            "download_id": "1pHQTYbMQvjfWtk3g3P15K6j8O2ynZKzD",
-            "download_id_list": [
-                "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/V1.5/SnapKee.V1.5.07.Update.rar",
-                "1pHQTYbMQvjfWtk3g3P15K6j8O2ynZKzD"
-            ]
-        },
-        {
-            "version": "1.5.06",
-            "download_id": "1TXl9tJS3k0XXI2_VWbdm8T91McGUtXN8",
-            "download_id_list": [
-                "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/V1.5/SnapKee.V1.5.06.Update.rar",
-                "1TXl9tJS3k0XXI2_VWbdm8T91McGUtXN8"
-            ]
-        },
-        {
-            "version": "1.5.05",
-            "download_id": "12FEJ2WNWbe2RelB8DpaRp6KHORvawhfd",
-            "download_id_list": [
-                "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/V1.5/SnapKee.V1.5.05.Update.rar",
-                "12FEJ2WNWbe2RelB8DpaRp6KHORvawhfd"
-            ]
-        },
-        {
-            "version": "1.5.04",
-            "download_id": "18hLWt9_G5tvG_aZo8UkihLRgEeuYfY2X",
-            "download_id_list": [
-                "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/V1.5/SnapKee.V1.5.04.Update.rar",
-                "18hLWt9_G5tvG_aZo8UkihLRgEeuYfY2X"
-            ]
-        },
-        {
-            "version": "1.5.03",
-            "download_id": "1MiTLXRDZrhiBhholaO_7DI7hS76g6Ffv",
-            "download_id_list": [
-                "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/V1.5/SnapKee.V1.5.03.Update.rar",
-                "1MiTLXRDZrhiBhholaO_7DI7hS76g6Ffv"
-            ]
-        },
-        {
-            "version": "1.5.02",
-            "download_id": "1BfZqSqU5E59SmGeGLPtxtG9SZCaI-MPq",
-            "download_id_list": [
-                "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/V1.5/SnapKee.V1.5.02.Update.rar",
-                "1BfZqSqU5E59SmGeGLPtxtG9SZCaI-MPq"
-            ]
-        },
-        {
-            "version": "1.5.01",
-            "download_id": "14qMbwg9bwST0x5GuC_uV9ei27j23w3XV",
-            "download_id_list": [
-                "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/V1.5/SnapKee.V1.5.01.Update.rar",
-                "14qMbwg9bwST0x5GuC_uV9ei27j23w3XV"
-            ]
-        },
-        {
-            "version": "1.5.00",
-            "download_id": "1LaRiTeAq3ALgcipwMvnYimDiNcfwKWu9",
-            "download_id_list": [
-                "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/V1.5/SnapKee.V1.5.00.Update.rar",
-                "1LaRiTeAq3ALgcipwMvnYimDiNcfwKWu9"
             ]
         }
     ]

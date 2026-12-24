@@ -81,11 +81,11 @@
     },
     {
         "name": "gallery-dl",
-        "version": "1.32.22",
-        "download_id": "1kMcr7O7C2yqvwUfGRYtqk94FRz7tVnqu",
+        "version": "1.32.23",
+        "download_id": "1UrxjCfyfAwWoBs83N9xOV3NRcmmStjDX",
         "download_id_list": [
-            "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/SNPK-Requirement/gallery-dl.v1.32.22.rar",
-            "1kMcr7O7C2yqvwUfGRYtqk94FRz7tVnqu"
+            "https://github.com/asmowarzone/safezone-cl-update-info/releases/download/SNPK-Requirement/gallery-dl.v1.32.23.rar",
+            "1UrxjCfyfAwWoBs83N9xOV3NRcmmStjDX"
         ],
         "filepath": "utilities/tools/yt-dlp/gallery-dl.exe",
         "rarpath": "utilities/tools/yt-dlp/gallery-dl.rar"
